@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8224afff0e6f59d42bd981a1e5b0f4f9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/ardhi/Leaflet.MousePosition/src/L.Control.MousePosition.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ardhi/Leaflet.MousePosition/src/L.Control.MousePosition.min.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_8224afff0e6f59d42bd981a1e5b0f4f9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8224afff0e6f59d42bd981a1e5b0f4f9 = L.map(
+                "map_8224afff0e6f59d42bd981a1e5b0f4f9",
+                {
+                    center: [37.52, 126.98],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_47c2996324688d25e51a5335f1373fc3 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_47c2996324688d25e51a5335f1373fc3.addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var tile_layer_412d99bb8d396b26883d694f9f997c41 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_412d99bb8d396b26883d694f9f997c41.addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var tile_layer_03485c8baaeea247e04e0ba612072cd4 = L.tileLayer(
+                "https://mt1.google.com/vt/lyrs=y\u0026x={x}\u0026y={y}\u0026z={z}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Google Satellite Hybrid",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_03485c8baaeea247e04e0ba612072cd4.addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var marker_07baee7c1105059af69a4a802ae3f5fc = L.marker(
+                [37.4982, 127.0816],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_89a9c54be8b872dfd14421bac6364d8b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4751892afe4274303076c8227615bd2e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f640df3ce1921d9dbe15f5f7807e1021 = $(`<div id="html_f640df3ce1921d9dbe15f5f7807e1021" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 강남 관측소</h4>             <b>지점 번호:</b> 400<br>             <b>시작일:</b> 2025-09-12<br>             <b>주소:</b> 서울특별시 강남구 일원동<br>             <b>좌표:</b> 37.4982, 127.0816         </div>         </div>`)[0];
+                popup_4751892afe4274303076c8227615bd2e.setContent(html_f640df3ce1921d9dbe15f5f7807e1021);
+            
+        
+
+        marker_07baee7c1105059af69a4a802ae3f5fc.bindPopup(popup_4751892afe4274303076c8227615bd2e)
+        ;
+
+        
+    
+    
+            marker_07baee7c1105059af69a4a802ae3f5fc.bindTooltip(
+                `<div>
+                     강남 AWS (400)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_07baee7c1105059af69a4a802ae3f5fc.setIcon(icon_89a9c54be8b872dfd14421bac6364d8b);
+            
+    
+            var marker_788ddaed915c1a17822685c199720089 = L.marker(
+                [37.4846, 127.026],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_bf3036fdd5b299c4610f72806656d2cc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d09fd8d762e6e5c5cccedd7b43aba1e1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_16ebffdaf891d36af05705daabac310f = $(`<div id="html_16ebffdaf891d36af05705daabac310f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 서초 관측소</h4>             <b>지점 번호:</b> 401<br>             <b>시작일:</b> 2022-09-23<br>             <b>주소:</b> 서울특별시 서초구 서초동<br>             <b>좌표:</b> 37.4846, 127.0260         </div>         </div>`)[0];
+                popup_d09fd8d762e6e5c5cccedd7b43aba1e1.setContent(html_16ebffdaf891d36af05705daabac310f);
+            
+        
+
+        marker_788ddaed915c1a17822685c199720089.bindPopup(popup_d09fd8d762e6e5c5cccedd7b43aba1e1)
+        ;
+
+        
+    
+    
+            marker_788ddaed915c1a17822685c199720089.bindTooltip(
+                `<div>
+                     서초 AWS (401)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_788ddaed915c1a17822685c199720089.setIcon(icon_bf3036fdd5b299c4610f72806656d2cc);
+            
+    
+            var marker_a9f530702652adf30fbb315e2cd4bfb2 = L.marker(
+                [37.5556, 127.145],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_5a5ee3fea39f4e61568c6639217719c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_85110fe1c3855c74547fe91bf725ebf8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_53898b835b1628f81c4257df12680e7d = $(`<div id="html_53898b835b1628f81c4257df12680e7d" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 강동 관측소</h4>             <b>지점 번호:</b> 402<br>             <b>시작일:</b> 2023-11-01<br>             <b>주소:</b> 서울특별시 강동구 고덕동<br>             <b>좌표:</b> 37.5556, 127.1450         </div>         </div>`)[0];
+                popup_85110fe1c3855c74547fe91bf725ebf8.setContent(html_53898b835b1628f81c4257df12680e7d);
+            
+        
+
+        marker_a9f530702652adf30fbb315e2cd4bfb2.bindPopup(popup_85110fe1c3855c74547fe91bf725ebf8)
+        ;
+
+        
+    
+    
+            marker_a9f530702652adf30fbb315e2cd4bfb2.bindTooltip(
+                `<div>
+                     강동 AWS (402)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a9f530702652adf30fbb315e2cd4bfb2.setIcon(icon_5a5ee3fea39f4e61568c6639217719c8);
+            
+    
+            var marker_35dcc7c456248dbf0647dd034668b679 = L.marker(
+                [37.4743, 127.1254],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_85a53c83d8fd444881186bc1012adc04 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0a21168c456601365078989b613d14e9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e74dac2035ca4741b7970d84c7512809 = $(`<div id="html_e74dac2035ca4741b7970d84c7512809" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 송파 관측소</h4>             <b>지점 번호:</b> 403<br>             <b>시작일:</b> 2024-12-05<br>             <b>주소:</b> 서울특별시 송파구 장지동<br>             <b>좌표:</b> 37.4743, 127.1254         </div>         </div>`)[0];
+                popup_0a21168c456601365078989b613d14e9.setContent(html_e74dac2035ca4741b7970d84c7512809);
+            
+        
+
+        marker_35dcc7c456248dbf0647dd034668b679.bindPopup(popup_0a21168c456601365078989b613d14e9)
+        ;
+
+        
+    
+    
+            marker_35dcc7c456248dbf0647dd034668b679.bindTooltip(
+                `<div>
+                     송파 AWS (403)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_35dcc7c456248dbf0647dd034668b679.setIcon(icon_85a53c83d8fd444881186bc1012adc04);
+            
+    
+            var marker_c26ed52f77360ff4a120d8a5a3d54499 = L.marker(
+                [37.5739, 126.8295],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_bfcd8cb7cc61008299ec4e7bde78faeb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08edb816606280451f9df451ac125881 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1906ee626dcb2a1c55f4a44f3ff9519a = $(`<div id="html_1906ee626dcb2a1c55f4a44f3ff9519a" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 강서 관측소</h4>             <b>지점 번호:</b> 404<br>             <b>시작일:</b> 2023-11-16<br>             <b>주소:</b> 서울특별시 강서구 화곡동<br>             <b>좌표:</b> 37.5739, 126.8295         </div>         </div>`)[0];
+                popup_08edb816606280451f9df451ac125881.setContent(html_1906ee626dcb2a1c55f4a44f3ff9519a);
+            
+        
+
+        marker_c26ed52f77360ff4a120d8a5a3d54499.bindPopup(popup_08edb816606280451f9df451ac125881)
+        ;
+
+        
+    
+    
+            marker_c26ed52f77360ff4a120d8a5a3d54499.bindTooltip(
+                `<div>
+                     강서 AWS (404)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c26ed52f77360ff4a120d8a5a3d54499.setIcon(icon_bfcd8cb7cc61008299ec4e7bde78faeb);
+            
+    
+            var marker_a0a89769f41d3bb48a02c370976434db = L.marker(
+                [37.5282, 126.8794],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_43faaf6e874447fc502beeaab4375f18 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e980176c6076e4cb8feb41340853e3a4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_dd074a17f0b20a73b1be74af3eeaddec = $(`<div id="html_dd074a17f0b20a73b1be74af3eeaddec" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 양천 관측소</h4>             <b>지점 번호:</b> 405<br>             <b>시작일:</b> 2024-07-31<br>             <b>주소:</b> 서울특별시 양천구 목동<br>             <b>좌표:</b> 37.5282, 126.8794         </div>         </div>`)[0];
+                popup_e980176c6076e4cb8feb41340853e3a4.setContent(html_dd074a17f0b20a73b1be74af3eeaddec);
+            
+        
+
+        marker_a0a89769f41d3bb48a02c370976434db.bindPopup(popup_e980176c6076e4cb8feb41340853e3a4)
+        ;
+
+        
+    
+    
+            marker_a0a89769f41d3bb48a02c370976434db.bindTooltip(
+                `<div>
+                     양천 AWS (405)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a0a89769f41d3bb48a02c370976434db.setIcon(icon_43faaf6e874447fc502beeaab4375f18);
+            
+    
+            var marker_4b1050174bc81bc87258b38ff156f3eb = L.marker(
+                [37.6656, 127.0304],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_a6500db46c219473016df32b3d02b781 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3f73e58837630669d4286f1447e6f1d8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_15b6b09dc8f3bf86cc2030e235dcf485 = $(`<div id="html_15b6b09dc8f3bf86cc2030e235dcf485" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 도봉 관측소</h4>             <b>지점 번호:</b> 406<br>             <b>시작일:</b> 2023-10-13<br>             <b>주소:</b> 서울특별시 도봉구 방학동<br>             <b>좌표:</b> 37.6656, 127.0304         </div>         </div>`)[0];
+                popup_3f73e58837630669d4286f1447e6f1d8.setContent(html_15b6b09dc8f3bf86cc2030e235dcf485);
+            
+        
+
+        marker_4b1050174bc81bc87258b38ff156f3eb.bindPopup(popup_3f73e58837630669d4286f1447e6f1d8)
+        ;
+
+        
+    
+    
+            marker_4b1050174bc81bc87258b38ff156f3eb.bindTooltip(
+                `<div>
+                     도봉 AWS (406)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4b1050174bc81bc87258b38ff156f3eb.setIcon(icon_a6500db46c219473016df32b3d02b781);
+            
+    
+            var marker_9f833fa78db93151ae32d1f0396955ba = L.marker(
+                [37.6219, 127.0919],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_cb582fef7606dd0664030d22a4b5b7cb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b5e96baa7c7ce30e8ddea58c8cf6a63 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cefa48b7b1c4240d70054b018c70278b = $(`<div id="html_cefa48b7b1c4240d70054b018c70278b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 노원 관측소</h4>             <b>지점 번호:</b> 407<br>             <b>시작일:</b> 2023-11-04<br>             <b>주소:</b> 서울특별시 노원구 공릉동<br>             <b>좌표:</b> 37.6219, 127.0919         </div>         </div>`)[0];
+                popup_8b5e96baa7c7ce30e8ddea58c8cf6a63.setContent(html_cefa48b7b1c4240d70054b018c70278b);
+            
+        
+
+        marker_9f833fa78db93151ae32d1f0396955ba.bindPopup(popup_8b5e96baa7c7ce30e8ddea58c8cf6a63)
+        ;
+
+        
+    
+    
+            marker_9f833fa78db93151ae32d1f0396955ba.bindTooltip(
+                `<div>
+                     노원 AWS (407)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9f833fa78db93151ae32d1f0396955ba.setIcon(icon_cb582fef7606dd0664030d22a4b5b7cb);
+            
+    
+            var marker_4044bfb17764c474b25929625eb02cb5 = L.marker(
+                [37.5846, 127.0604],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_3234e7ff7ad5b8b3d8baa527f1c6fcf7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d4a01c431d94e9b13b92f50443adcd5c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_daaca738d331f9743835e3bd6682a83b = $(`<div id="html_daaca738d331f9743835e3bd6682a83b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 동대문 관측소</h4>             <b>지점 번호:</b> 408<br>             <b>시작일:</b> 2023-10-14<br>             <b>주소:</b> 서울특별시 동대문구 전농동<br>             <b>좌표:</b> 37.5846, 127.0604         </div>         </div>`)[0];
+                popup_d4a01c431d94e9b13b92f50443adcd5c.setContent(html_daaca738d331f9743835e3bd6682a83b);
+            
+        
+
+        marker_4044bfb17764c474b25929625eb02cb5.bindPopup(popup_d4a01c431d94e9b13b92f50443adcd5c)
+        ;
+
+        
+    
+    
+            marker_4044bfb17764c474b25929625eb02cb5.bindTooltip(
+                `<div>
+                     동대문 AWS (408)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4044bfb17764c474b25929625eb02cb5.setIcon(icon_3234e7ff7ad5b8b3d8baa527f1c6fcf7);
+            
+    
+            var marker_2969ffb7bcc9777ac12ca4d002673cde = L.marker(
+                [37.5855, 127.0868],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_d9f8da46301c0b479c4bd77da7fec8de = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2ad9ec9e7ecb8965da90738922a3fff0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_51f0d7ea9f20558d9e78aeeb224b12f5 = $(`<div id="html_51f0d7ea9f20558d9e78aeeb224b12f5" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 중랑 관측소</h4>             <b>지점 번호:</b> 409<br>             <b>시작일:</b> 2023-11-01<br>             <b>주소:</b> 서울특별시 중랑구 면목동<br>             <b>좌표:</b> 37.5855, 127.0868         </div>         </div>`)[0];
+                popup_2ad9ec9e7ecb8965da90738922a3fff0.setContent(html_51f0d7ea9f20558d9e78aeeb224b12f5);
+            
+        
+
+        marker_2969ffb7bcc9777ac12ca4d002673cde.bindPopup(popup_2ad9ec9e7ecb8965da90738922a3fff0)
+        ;
+
+        
+    
+    
+            marker_2969ffb7bcc9777ac12ca4d002673cde.bindTooltip(
+                `<div>
+                     중랑 AWS (409)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2969ffb7bcc9777ac12ca4d002673cde.setIcon(icon_d9f8da46301c0b479c4bd77da7fec8de);
+            
+    
+            var marker_dc6d12042a7c2fccb5c8ed2c3de617c0 = L.marker(
+                [37.4933, 126.9175],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_ffa987421c2939b416d2c4d3be8b01a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c1f748572490c35bb87f8088349a8d15 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8564e1c734430d92bca8ff248edb0955 = $(`<div id="html_8564e1c734430d92bca8ff248edb0955" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 기상청 관측소</h4>             <b>지점 번호:</b> 410<br>             <b>시작일:</b> 2020-12-12<br>             <b>주소:</b> 서울특별시 동작구 신대방동<br>             <b>좌표:</b> 37.4933, 126.9175         </div>         </div>`)[0];
+                popup_c1f748572490c35bb87f8088349a8d15.setContent(html_8564e1c734430d92bca8ff248edb0955);
+            
+        
+
+        marker_dc6d12042a7c2fccb5c8ed2c3de617c0.bindPopup(popup_c1f748572490c35bb87f8088349a8d15)
+        ;
+
+        
+    
+    
+            marker_dc6d12042a7c2fccb5c8ed2c3de617c0.bindTooltip(
+                `<div>
+                     기상청 AWS (410)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dc6d12042a7c2fccb5c8ed2c3de617c0.setIcon(icon_ffa987421c2939b416d2c4d3be8b01a1);
+            
+    
+            var marker_d1c63c07cb10eff7143011fc01f17e8d = L.marker(
+                [37.5517, 126.9292],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_b3f2553814982922a3f591c134a66a71 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_46007e29ac3b8ad115c3c92aad107f03 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_404985411f9eb55e9435851d2c762583 = $(`<div id="html_404985411f9eb55e9435851d2c762583" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 마포 관측소</h4>             <b>지점 번호:</b> 411<br>             <b>시작일:</b> 2024-10-03<br>             <b>주소:</b> 서울특별시 마포구 망원동<br>             <b>좌표:</b> 37.5517, 126.9292         </div>         </div>`)[0];
+                popup_46007e29ac3b8ad115c3c92aad107f03.setContent(html_404985411f9eb55e9435851d2c762583);
+            
+        
+
+        marker_d1c63c07cb10eff7143011fc01f17e8d.bindPopup(popup_46007e29ac3b8ad115c3c92aad107f03)
+        ;
+
+        
+    
+    
+            marker_d1c63c07cb10eff7143011fc01f17e8d.bindTooltip(
+                `<div>
+                     마포 AWS (411)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d1c63c07cb10eff7143011fc01f17e8d.setIcon(icon_b3f2553814982922a3f591c134a66a71);
+            
+    
+            var marker_ec236cf2434392c6c8893665ad70830b = L.marker(
+                [37.5705, 126.9408],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_f41c571d1c89c39c3c19167530cf7db3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a282bc0b85be70ba2a8cb10446227037 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c60a37fecf3685636992f2b465d715fd = $(`<div id="html_c60a37fecf3685636992f2b465d715fd" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 서대문 관측소</h4>             <b>지점 번호:</b> 412<br>             <b>시작일:</b> 2020-10-10<br>             <b>주소:</b> 서울특별시 서대문구 신촌동<br>             <b>좌표:</b> 37.5705, 126.9408         </div>         </div>`)[0];
+                popup_a282bc0b85be70ba2a8cb10446227037.setContent(html_c60a37fecf3685636992f2b465d715fd);
+            
+        
+
+        marker_ec236cf2434392c6c8893665ad70830b.bindPopup(popup_a282bc0b85be70ba2a8cb10446227037)
+        ;
+
+        
+    
+    
+            marker_ec236cf2434392c6c8893665ad70830b.bindTooltip(
+                `<div>
+                     서대문 AWS (412)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ec236cf2434392c6c8893665ad70830b.setIcon(icon_f41c571d1c89c39c3c19167530cf7db3);
+            
+    
+            var marker_ac20cc5150967125b0b6b5b4152e548e = L.marker(
+                [37.5334, 127.086],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_06c133aaaf284b8c1975058833b8f53d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_39cf9b927fc3112a19482bebb0b60ccc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fdb6032a2b346b36b35a27456f0cb60d = $(`<div id="html_fdb6032a2b346b36b35a27456f0cb60d" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 광진 관측소</h4>             <b>지점 번호:</b> 413<br>             <b>시작일:</b> 2024-05-09<br>             <b>주소:</b> 서울특별시 광진구 자양동<br>             <b>좌표:</b> 37.5334, 127.0860         </div>         </div>`)[0];
+                popup_39cf9b927fc3112a19482bebb0b60ccc.setContent(html_fdb6032a2b346b36b35a27456f0cb60d);
+            
+        
+
+        marker_ac20cc5150967125b0b6b5b4152e548e.bindPopup(popup_39cf9b927fc3112a19482bebb0b60ccc)
+        ;
+
+        
+    
+    
+            marker_ac20cc5150967125b0b6b5b4152e548e.bindTooltip(
+                `<div>
+                     광진 AWS (413)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ac20cc5150967125b0b6b5b4152e548e.setIcon(icon_06c133aaaf284b8c1975058833b8f53d);
+            
+    
+            var marker_26b05f4ccf0cc3df9e47b759a605edfa = L.marker(
+                [37.6113, 126.9998],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_1e70969e3bbc3200125c86bad8b093fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_47fd40522a7d18afa89f7399524c7dbf = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c5d14d5b30a32bb4304012cc7bd58df6 = $(`<div id="html_c5d14d5b30a32bb4304012cc7bd58df6" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 성북 관측소</h4>             <b>지점 번호:</b> 414<br>             <b>시작일:</b> 2023-11-01<br>             <b>주소:</b> 서울특별시 성북구 정릉동<br>             <b>좌표:</b> 37.6113, 126.9998         </div>         </div>`)[0];
+                popup_47fd40522a7d18afa89f7399524c7dbf.setContent(html_c5d14d5b30a32bb4304012cc7bd58df6);
+            
+        
+
+        marker_26b05f4ccf0cc3df9e47b759a605edfa.bindPopup(popup_47fd40522a7d18afa89f7399524c7dbf)
+        ;
+
+        
+    
+    
+            marker_26b05f4ccf0cc3df9e47b759a605edfa.bindTooltip(
+                `<div>
+                     성북 AWS (414)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_26b05f4ccf0cc3df9e47b759a605edfa.setIcon(icon_1e70969e3bbc3200125c86bad8b093fb);
+            
+    
+            var marker_76026b7ad2d5ba9d77b33a1f4e0925a0 = L.marker(
+                [37.5196, 126.9763],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_8ec695ae55328bb2ab4e58a6725bd8f4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_374cac841f258ff533d813806bc057da = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ba5c216a9aa0f70f91997fc3813073ac = $(`<div id="html_ba5c216a9aa0f70f91997fc3813073ac" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 용산 관측소</h4>             <b>지점 번호:</b> 415<br>             <b>시작일:</b> 2024-10-15<br>             <b>주소:</b> 서울특별시 용산구 이촌동<br>             <b>좌표:</b> 37.5196, 126.9763         </div>         </div>`)[0];
+                popup_374cac841f258ff533d813806bc057da.setContent(html_ba5c216a9aa0f70f91997fc3813073ac);
+            
+        
+
+        marker_76026b7ad2d5ba9d77b33a1f4e0925a0.bindPopup(popup_374cac841f258ff533d813806bc057da)
+        ;
+
+        
+    
+    
+            marker_76026b7ad2d5ba9d77b33a1f4e0925a0.bindTooltip(
+                `<div>
+                     용산 AWS (415)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_76026b7ad2d5ba9d77b33a1f4e0925a0.setIcon(icon_8ec695ae55328bb2ab4e58a6725bd8f4);
+            
+    
+            var marker_a3760ace8ec3fabfdc61a94ce17f72ec = L.marker(
+                [37.6465, 126.9427],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_68d8bfa8f0f5e5e796c9a4c50319f210 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_072df8bd2a5c5ecebeeec8229d5b3e42 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d81b07faa1defc06befc3d8ede579525 = $(`<div id="html_d81b07faa1defc06befc3d8ede579525" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 은평 관측소</h4>             <b>지점 번호:</b> 416<br>             <b>시작일:</b> 2022-09-21<br>             <b>주소:</b> 서울특별시 은평구 진관동<br>             <b>좌표:</b> 37.6465, 126.9427         </div>         </div>`)[0];
+                popup_072df8bd2a5c5ecebeeec8229d5b3e42.setContent(html_d81b07faa1defc06befc3d8ede579525);
+            
+        
+
+        marker_a3760ace8ec3fabfdc61a94ce17f72ec.bindPopup(popup_072df8bd2a5c5ecebeeec8229d5b3e42)
+        ;
+
+        
+    
+    
+            marker_a3760ace8ec3fabfdc61a94ce17f72ec.bindTooltip(
+                `<div>
+                     은평 AWS (416)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a3760ace8ec3fabfdc61a94ce17f72ec.setIcon(icon_68d8bfa8f0f5e5e796c9a4c50319f210);
+            
+    
+            var marker_f564622442cdc1cc8186c2e8adbb9b8b = L.marker(
+                [37.4655, 126.9002],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_2fe2d2ecdb48e7addde81ba4eeed0749 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5eb3b4a385bf1749b5f7e361f2cc5a2e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_87af39cf8f180099d51f20c0dcc05d79 = $(`<div id="html_87af39cf8f180099d51f20c0dcc05d79" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 금천 관측소</h4>             <b>지점 번호:</b> 417<br>             <b>시작일:</b> 2024-10-15<br>             <b>주소:</b> 서울특별시 금천구 독산동<br>             <b>좌표:</b> 37.4655, 126.9002         </div>         </div>`)[0];
+                popup_5eb3b4a385bf1749b5f7e361f2cc5a2e.setContent(html_87af39cf8f180099d51f20c0dcc05d79);
+            
+        
+
+        marker_f564622442cdc1cc8186c2e8adbb9b8b.bindPopup(popup_5eb3b4a385bf1749b5f7e361f2cc5a2e)
+        ;
+
+        
+    
+    
+            marker_f564622442cdc1cc8186c2e8adbb9b8b.bindTooltip(
+                `<div>
+                     금천 AWS (417)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f564622442cdc1cc8186c2e8adbb9b8b.setIcon(icon_2fe2d2ecdb48e7addde81ba4eeed0749);
+            
+    
+            var marker_7d3d7b7a4e9d0542a05896cc976285f1 = L.marker(
+                [37.5249, 126.939],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_9e523cce88b5cb38d0e7237c7dfecc5e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e48eeb490c7bbdf18196e643b58986a9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_03f5ee671cf9e6392133ef78fa1cdabd = $(`<div id="html_03f5ee671cf9e6392133ef78fa1cdabd" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 한강 관측소</h4>             <b>지점 번호:</b> 418<br>             <b>시작일:</b> 2025-09-26<br>             <b>주소:</b> 서울특별시 영등포구 여의도동<br>             <b>좌표:</b> 37.5249, 126.9390         </div>         </div>`)[0];
+                popup_e48eeb490c7bbdf18196e643b58986a9.setContent(html_03f5ee671cf9e6392133ef78fa1cdabd);
+            
+        
+
+        marker_7d3d7b7a4e9d0542a05896cc976285f1.bindPopup(popup_e48eeb490c7bbdf18196e643b58986a9)
+        ;
+
+        
+    
+    
+            marker_7d3d7b7a4e9d0542a05896cc976285f1.bindTooltip(
+                `<div>
+                     한강 AWS (418)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7d3d7b7a4e9d0542a05896cc976285f1.setIcon(icon_9e523cce88b5cb38d0e7237c7dfecc5e);
+            
+    
+            var marker_4fc0fec85db3049ed1deca9deb641f49 = L.marker(
+                [37.5524, 126.9874],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_45fc31e7aaef975178e4e4425d18e66a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_722dee608c75f93efaf73fc38a37675c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_45a2a231597055007df21fb50d71ba58 = $(`<div id="html_45a2a231597055007df21fb50d71ba58" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 중구 관측소</h4>             <b>지점 번호:</b> 419<br>             <b>시작일:</b> 2021-07-23<br>             <b>주소:</b> 서울특별시 중구 예장동<br>             <b>좌표:</b> 37.5524, 126.9874         </div>         </div>`)[0];
+                popup_722dee608c75f93efaf73fc38a37675c.setContent(html_45a2a231597055007df21fb50d71ba58);
+            
+        
+
+        marker_4fc0fec85db3049ed1deca9deb641f49.bindPopup(popup_722dee608c75f93efaf73fc38a37675c)
+        ;
+
+        
+    
+    
+            marker_4fc0fec85db3049ed1deca9deb641f49.bindTooltip(
+                `<div>
+                     중구 AWS (419)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4fc0fec85db3049ed1deca9deb641f49.setIcon(icon_45fc31e7aaef975178e4e4425d18e66a);
+            
+    
+            var marker_be907e60596f21224c2fe9fb372a6076 = L.marker(
+                [37.5472, 127.0389],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_0b35283ebee54def8c89e30533887992 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_046969b1a53aaa1856945fc06d52a380 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8849fb11149b65117f2e02195f0636d4 = $(`<div id="html_8849fb11149b65117f2e02195f0636d4" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 성동 관측소</h4>             <b>지점 번호:</b> 421<br>             <b>시작일:</b> 2023-11-01<br>             <b>주소:</b> 서울특별시 성동구 성수동1가<br>             <b>좌표:</b> 37.5472, 127.0389         </div>         </div>`)[0];
+                popup_046969b1a53aaa1856945fc06d52a380.setContent(html_8849fb11149b65117f2e02195f0636d4);
+            
+        
+
+        marker_be907e60596f21224c2fe9fb372a6076.bindPopup(popup_046969b1a53aaa1856945fc06d52a380)
+        ;
+
+        
+    
+    
+            marker_be907e60596f21224c2fe9fb372a6076.bindTooltip(
+                `<div>
+                     성동 AWS (421)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_be907e60596f21224c2fe9fb372a6076.setIcon(icon_0b35283ebee54def8c89e30533887992);
+            
+    
+            var marker_7bf5b11b082b486a92caea0039f86edb = L.marker(
+                [37.4933, 126.8263],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_011e2c2dd363abab5a8f2a8adae2bee1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e9882da42db80fb48e5dd9cffaba684f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_14f80fbfd7a216ae648587c9c5df5bcf = $(`<div id="html_14f80fbfd7a216ae648587c9c5df5bcf" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 구로 관측소</h4>             <b>지점 번호:</b> 423<br>             <b>시작일:</b> 2023-10-25<br>             <b>주소:</b> 서울특별시 구로구 온수동<br>             <b>좌표:</b> 37.4933, 126.8263         </div>         </div>`)[0];
+                popup_e9882da42db80fb48e5dd9cffaba684f.setContent(html_14f80fbfd7a216ae648587c9c5df5bcf);
+            
+        
+
+        marker_7bf5b11b082b486a92caea0039f86edb.bindPopup(popup_e9882da42db80fb48e5dd9cffaba684f)
+        ;
+
+        
+    
+    
+            marker_7bf5b11b082b486a92caea0039f86edb.bindTooltip(
+                `<div>
+                     구로 AWS (423)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7bf5b11b082b486a92caea0039f86edb.setIcon(icon_011e2c2dd363abab5a8f2a8adae2bee1);
+            
+    
+            var marker_06b4965e4ac93fc797e71856eb31273e = L.marker(
+                [37.638, 127.0098],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_1d966227b4b1652ba7880f0c76b94d79 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b8e5403fd1fcd6368f804afb878f5fd1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a8378cf52ab45eabb66e7e4b9df0600a = $(`<div id="html_a8378cf52ab45eabb66e7e4b9df0600a" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 강북 관측소</h4>             <b>지점 번호:</b> 424<br>             <b>시작일:</b> 2024-07-31<br>             <b>주소:</b> 서울특별시 강북구 수유동<br>             <b>좌표:</b> 37.6380, 127.0098         </div>         </div>`)[0];
+                popup_b8e5403fd1fcd6368f804afb878f5fd1.setContent(html_a8378cf52ab45eabb66e7e4b9df0600a);
+            
+        
+
+        marker_06b4965e4ac93fc797e71856eb31273e.bindPopup(popup_b8e5403fd1fcd6368f804afb878f5fd1)
+        ;
+
+        
+    
+    
+            marker_06b4965e4ac93fc797e71856eb31273e.bindTooltip(
+                `<div>
+                     강북 AWS (424)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_06b4965e4ac93fc797e71856eb31273e.setIcon(icon_1d966227b4b1652ba7880f0c76b94d79);
+            
+    
+            var marker_60697c59b08522b93a394eb52ca3d5ca = L.marker(
+                [37.4635, 126.9815],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_7b9e23653dd5d6a117481e925df4c177 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_105ae2a6bf1de896f539a980dcde9214 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f3cbce6e88a8c7d6f3479a133d137e77 = $(`<div id="html_f3cbce6e88a8c7d6f3479a133d137e77" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 남현 관측소</h4>             <b>지점 번호:</b> 425<br>             <b>시작일:</b> 2022-10-26<br>             <b>주소:</b> 서울특별시 관악구 남현동<br>             <b>좌표:</b> 37.4635, 126.9815         </div>         </div>`)[0];
+                popup_105ae2a6bf1de896f539a980dcde9214.setContent(html_f3cbce6e88a8c7d6f3479a133d137e77);
+            
+        
+
+        marker_60697c59b08522b93a394eb52ca3d5ca.bindPopup(popup_105ae2a6bf1de896f539a980dcde9214)
+        ;
+
+        
+    
+    
+            marker_60697c59b08522b93a394eb52ca3d5ca.bindTooltip(
+                `<div>
+                     남현 AWS (425)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_60697c59b08522b93a394eb52ca3d5ca.setIcon(icon_7b9e23653dd5d6a117481e925df4c177);
+            
+    
+            var marker_1d50cc14195a4173907edbd22fbbab99 = L.marker(
+                [37.4528, 126.9502],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_1198479071772262328e49677d81ea02 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f2b2daf8d075fdcedaee6fe24b367d1d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ef4f1920c60a13fa67abfc61aa4f9792 = $(`<div id="html_ef4f1920c60a13fa67abfc61aa4f9792" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 관악 관측소</h4>             <b>지점 번호:</b> 509<br>             <b>시작일:</b> 2023-11-01<br>             <b>주소:</b> 서울특별시 관악구 신림동<br>             <b>좌표:</b> 37.4528, 126.9502         </div>         </div>`)[0];
+                popup_f2b2daf8d075fdcedaee6fe24b367d1d.setContent(html_ef4f1920c60a13fa67abfc61aa4f9792);
+            
+        
+
+        marker_1d50cc14195a4173907edbd22fbbab99.bindPopup(popup_f2b2daf8d075fdcedaee6fe24b367d1d)
+        ;
+
+        
+    
+    
+            marker_1d50cc14195a4173907edbd22fbbab99.bindTooltip(
+                `<div>
+                     관악 AWS (509)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1d50cc14195a4173907edbd22fbbab99.setIcon(icon_1198479071772262328e49677d81ea02);
+            
+    
+            var marker_1333e0863022d7c3cca3f5e7bc40ad8a = L.marker(
+                [37.5271, 126.9071],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_fd14deb83c320ed8e010bf60e828d458 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9f39e1c0b1e9df6e6f9020f0c817812b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cdc2c7cd648924a392829421968d08f6 = $(`<div id="html_cdc2c7cd648924a392829421968d08f6" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 영등포 관측소</h4>             <b>지점 번호:</b> 510<br>             <b>시작일:</b> 2024-10-15<br>             <b>주소:</b> 서울특별시 영등포구 당산동<br>             <b>좌표:</b> 37.5271, 126.9071         </div>         </div>`)[0];
+                popup_9f39e1c0b1e9df6e6f9020f0c817812b.setContent(html_cdc2c7cd648924a392829421968d08f6);
+            
+        
+
+        marker_1333e0863022d7c3cca3f5e7bc40ad8a.bindPopup(popup_9f39e1c0b1e9df6e6f9020f0c817812b)
+        ;
+
+        
+    
+    
+            marker_1333e0863022d7c3cca3f5e7bc40ad8a.bindTooltip(
+                `<div>
+                     영등포 AWS (510)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1333e0863022d7c3cca3f5e7bc40ad8a.setIcon(icon_fd14deb83c320ed8e010bf60e828d458);
+            
+    
+            var marker_1f078c07b48151cc6e2e5c0957d6a244 = L.marker(
+                [37.5004, 126.9765],
+                {
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+        
+    
+            var icon_ee6b8a02b4c6a037266092e56f859588 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c15cfab78f026ed1c63d2a8bbe41b192 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b8e6fa82f0c25b4ed0483a516b38f7eb = $(`<div id="html_b8e6fa82f0c25b4ed0483a516b38f7eb" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Malgun Gothic', sans-serif; width: 220px; font-size: 12px; line-height: 1.5;">             <h4 style="margin: 0 0 5px 0; color: #1f4e79; font-size: 14px;">📍 현충원 관측소</h4>             <b>지점 번호:</b> 889<br>             <b>시작일:</b> 2023-11-01<br>             <b>주소:</b> 서울특별시 동작구 사당동<br>             <b>좌표:</b> 37.5004, 126.9765         </div>         </div>`)[0];
+                popup_c15cfab78f026ed1c63d2a8bbe41b192.setContent(html_b8e6fa82f0c25b4ed0483a516b38f7eb);
+            
+        
+
+        marker_1f078c07b48151cc6e2e5c0957d6a244.bindPopup(popup_c15cfab78f026ed1c63d2a8bbe41b192)
+        ;
+
+        
+    
+    
+            marker_1f078c07b48151cc6e2e5c0957d6a244.bindTooltip(
+                `<div>
+                     현충원 AWS (889)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1f078c07b48151cc6e2e5c0957d6a244.setIcon(icon_ee6b8a02b4c6a037266092e56f859588);
+            
+    
+            var mouse_position_e5e40dd168de1ba12f098d7170dca426 = new L.Control.MousePosition(
+                {
+  "position": "bottomright",
+  "separator": " : ",
+  "emptyString": "Unavailable",
+  "lngFirst": false,
+  "numDigits": 5,
+  "prefix": "",
+}
+            );
+            mouse_position_e5e40dd168de1ba12f098d7170dca426.options["latFormatter"] =
+                undefined;
+            mouse_position_e5e40dd168de1ba12f098d7170dca426.options["lngFormatter"] =
+                undefined;
+            map_8224afff0e6f59d42bd981a1e5b0f4f9.addControl(mouse_position_e5e40dd168de1ba12f098d7170dca426);
+        
+    
+            var layer_control_f8f033049516d661f0f2ca7bcc870262_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_47c2996324688d25e51a5335f1373fc3,
+                    "\uc624\ud508 \uc2a4\ud2b8\ub9ac\ud2b8 \ub9f5" : tile_layer_412d99bb8d396b26883d694f9f997c41,
+                    "\uad6c\uae00 \uc704\uc131 \ud558\uc774\ube0c\ub9ac\ub4dc(\uc2e4\uc0ac \uc0ac\uc9c4)" : tile_layer_03485c8baaeea247e04e0ba612072cd4,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_f8f033049516d661f0f2ca7bcc870262 = L.control.layers(
+                layer_control_f8f033049516d661f0f2ca7bcc870262_layers.base_layers,
+                layer_control_f8f033049516d661f0f2ca7bcc870262_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_8224afff0e6f59d42bd981a1e5b0f4f9);
+
+        
+</script>
+</html>

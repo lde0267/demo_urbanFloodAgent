@@ -1,0 +1,22 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# large / raw data - not needed at runtime
+data/DEM_seoul/
+data/road/
+data/boundaries/
+data/dem.gpkg
+data/drainpipe/tv_swm_wal_mea_202508.csv
+data/drainpipe/drain_fill_data_202208.csv
+data/drainpipe/sensor_metadata.gpkg
+data/drainpipe/sensor_metadata_with_coords.csv
+data/reports/
+
+# vscode
+.vscode/

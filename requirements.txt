@@ -1,0 +1,12 @@
+streamlit==1.59.2
+streamlit-folium==0.27.2
+folium==0.20.0
+geopandas==1.1.4
+pyproj==3.7.2
+shapely==2.1.2
+pandas==3.0.3
+numpy==2.4.6
+matplotlib==3.11.0
+requests==2.34.2
+python-dotenv==1.2.2
+google-generativeai==0.8.6
