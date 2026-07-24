@@ -9,6 +9,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
+import matplotlib.font_manager as fm
 
 from core.get_drain_data import SeoulDrainpipeAPI
 from core.location_rainfall_min import SpatialLocator, WeatherAPIClient, AgentPayloadBuilder
@@ -16,7 +17,14 @@ from core.location_rainfall_min import SpatialLocator, WeatherAPIClient, AgentPa
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding='utf-8')
 
-plt.rcParams['font.family'] = 'Malgun Gothic'
+# 로컬(Windows)엔 Malgun Gothic, 배포 서버(Linux + fonts-nanum)엔 NanumGothic이 있으므로
+# 실제 설치된 폰트 중 먼저 발견되는 걸 사용 (없으면 기본 폰트로 깨진 채 표시됨)
+_KOREAN_FONT_CANDIDATES = ['Malgun Gothic', 'NanumGothic', 'AppleGothic']
+_installed_fonts = {f.name for f in fm.fontManager.ttflist}
+for _font_name in _KOREAN_FONT_CANDIDATES:
+    if _font_name in _installed_fonts:
+        plt.rcParams['font.family'] = _font_name
+        break
 plt.rcParams['axes.unicode_minus'] = False
 
 DRAIN_METADATA_PATH = './data/drainpipe/sensor_metadata_2022.csv'
